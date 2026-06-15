@@ -1,0 +1,4 @@
+fastapi
+uvicorn[standard]
+deep-translator
+python-dotenv
